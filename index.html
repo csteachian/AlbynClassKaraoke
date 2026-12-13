@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Class Karaoke</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎤</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="demo-banner" class="demo-banner" hidden>
+    Demo mode: songs are only saved in this browser. Add your Apps Script URL to <code>config.js</code> to go live.
+  </div>
+
+  <header class="topbar">
+    <a href="#/" class="brand"><span aria-hidden="true">🎤</span> <span id="brand-name">Class Karaoke</span></a>
+    <nav class="topnav">
+      <a href="#/student" data-nav="student">Add songs</a>
+      <a href="#/teacher" data-nav="teacher">Teacher</a>
+    </nav>
+  </header>
+
+  <main id="app" class="container" aria-live="polite"></main>
+
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+  <div id="modal-root"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
