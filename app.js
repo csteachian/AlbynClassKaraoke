@@ -209,7 +209,7 @@
           '<a class="counter-btn" href="#/student">🎶 Add my songs<small>Students start here</small></a>' +
           '<a class="counter-btn teacher" href="#/teacher">🎛️ Teacher<small>Run the show</small></a>' +
         "</div>" +
-        '<p class="credit">Milk Shake Bar artwork drawn by one of our students ✏️</p>';
+        '<p class="credit">Milk Shake Bar artwork drawn by Samin 💖</p>';
       api("stats").then(function (s) {
         $("#st-pending").textContent = s.pending;
         $("#st-singers").textContent = s.singers;
